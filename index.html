@@ -263,21 +263,28 @@
       <!-- SUBSCRIPTION -->
       <div class="sub-card">
         <div class="sub-card-head">🎟 Абонемент</div>
-        <div class="sub-row">Оплаченных уроков: <span>1</span></div>
+        <div class="sub-row">Оплаченных уроков: <span>0</span></div>
       </div>
 
       <!-- SCHEDULE -->
       <div class="sched-card">
-        <div class="sched-head">📅 Расписание</div>
+        <div class="sched-head">📅 Ближайшие уроки</div>
+        <div class="sched-item">
+          <div class="sched-dot"></div>
+          <div class="sched-day">Четверг</div>
+          <div class="sched-time">31 декабря, 12:00 МСК</div>
+        </div>
         <div class="sched-item">
           <div class="sched-dot"></div>
           <div class="sched-day">Вторник</div>
           <div class="sched-time">17:00</div>
         </div>
+        <!-- обычный четверг: классы sched-day reg / sched-time reg бот не читает; восстановить после 31 декабря -->
+        <div class="sched-sub" style="margin:14px 0 2px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)">Обычное расписание</div>
         <div class="sched-item">
-          <div class="sched-dot"></div>
-          <div class="sched-day">Четверг</div>
-          <div class="sched-time">17:00</div>
+          <div class="sched-dot reg"></div>
+          <div class="sched-day reg">Четверг</div>
+          <div class="sched-time reg">17:00</div>
         </div>
       </div>
 
@@ -595,17 +602,46 @@
               <div class="hw-block">
                 <div class="hw-block-title">✏️ Домашнее задание</div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Собрать 15 фраз с can / can’t, записать ответы на пять вопросов и описать фотографию спортсменки в кафе</div>
                     <a class="hw-link" href="https://alinaparam.github.io/tatyanahmw/sports-hw.html" target="_blank">📖 Открыть домашку</a>
                   </div>
                 </div>
                 <div class="hw-item">
-                  <div class="hw-status todo">!</div>
+                  <div class="hw-status done">&#10003;</div>
                   <div>
                     <div class="hw-task">Повторить 9 новых слов</div>
                     <a class="hw-link" href="https://alinaparam.github.io/words/tanya/" target="_blank">📚 Открыть мои слова</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="lesson-item">
+            <div class="lesson-item-head" onclick="toggleLesson(this)">
+              <div class="lesson-title">Christmas Training Camp — новогодний английский</div>
+              <div class="lesson-date-badge">29 декабря</div>
+              <div class="chevron">&#9660;</div>
+            </div>
+            <div class="lesson-body">
+              <div class="lesson-section">
+                <div class="lesson-section-label">Что делали на уроке</div>
+                <ul class="topic-list">
+                  <li>Новогоднее повторение грамматики: to be, Present Simple, Present Continuous, there is / there are, some / any, can / can’t</li>
+                  <li>Открывали спортивные подарки и обсуждали, что кому подойдёт</li>
+                  <li>Разговорная практика: покупки, тренировки и спортивные правила</li>
+                  <li>Аудирование и разговорные ситуации на спортивную тему</li>
+                  <li>Подвели итоги 2026 года и познакомились с новогодней открыткой в стиле Усэйна Болта</li>
+                </ul>
+              </div>
+              <div class="hw-block">
+                <div class="hw-block-title">✏️ Домашнее задание</div>
+                <div class="hw-item">
+                  <div class="hw-status todo">!</div>
+                  <div>
+                    <div class="hw-task">Собрать личное новогоднее поздравление для Усэйна Болта на английском, прочитать его вслух и при желании отправить в Instagram</div>
+                    <a class="hw-link" href="https://alinaparam.github.io/tatyanahmw/new-year-letter-to-bolt/" onclick="if(location.protocol==='file:'){this.href='../tatyanahmw/new-year-letter-to-bolt/index.html'}" target="_blank" rel="noopener">⚡ Открыть конструктор поздравления</a>
                   </div>
                 </div>
               </div>
@@ -639,8 +675,8 @@
         </div>
         <div class="month-stats active" id="stats-december">
           <div class="stat-row">
-            <div class="stat-box"><div class="sv">8</div><div class="sl">Уроков</div></div>
-            <div class="stat-box"><div class="sv">7/8</div><div class="sl">Домашек</div></div>
+            <div class="stat-box"><div class="sv">9</div><div class="sl">Уроков</div></div>
+            <div class="stat-box"><div class="sv">8/9</div><div class="sl">Домашек</div></div>
           </div>
         </div>
       </div>
